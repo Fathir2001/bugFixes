@@ -379,37 +379,89 @@ nav {
   max-width: 135px;
 }
 
+.dark {
+  background-color: #111111;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.dark h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--white);
+  font-family: var(--header-font);
+  margin-bottom: 0;
+}
+
 .booking-form {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  max-width: 500px;
+  max-width: 620px;
   margin: 40px auto 0;
 }
 
 .booking-form input,
 .booking-form select,
 .booking-form textarea {
-  padding: 12px;
+  padding: 14px 16px;
   border: none;
   border-radius: 5px;
   outline: none;
+  font-size: 0.95rem;
+  font-family: "Montserrat", sans-serif;
+  width: 100%;
+  background-color: var(--white);
+  color: var(--text-dark);
+}
+
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+  color: var(--extra-light);
+}
+
+.booking-form select {
+  color: var(--extra-light);
+  cursor: pointer;
+  appearance: auto;
 }
 
 .booking-form textarea {
-  height: 100px;
+  height: 120px;
   resize: none;
+}
+
+.booking-form .btn {
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #f0a500;
+  color: var(--white);
+  border-radius: 5px;
+  letter-spacing: 0.5px;
+}
+
+.booking-form .btn:hover {
+  background-color: #d4920a;
 }
 
 .whatsapp-btn {
   display: block;
   width: fit-content;
   margin: 20px auto 0;
-  padding: 12px 25px;
+  padding: 14px 32px;
   background: #25D366;
   color: white;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
   text-decoration: none;
   border-radius: 30px;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  background: #1ebe5d;
 }
 
 @keyframes scroll {
